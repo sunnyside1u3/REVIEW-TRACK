@@ -70,9 +70,9 @@ Draw charts (category averages, rating distribution) from the menu
 Switch the main program to the object-oriented design in reviewtrack_oop.py
 Add a simple graphical interface
         **TEAM**
-Name	Enrollment No.
-Abhay Mondal	S26CSEU2768
-Sunny Dey	S26CSEU2817
-Manidhar Ketha	S26CSEU2917
-Sarthak	S26CSEU2771
-Ekansh	S26CSEU2778
+NAME             ENROLMENT NO.
+Sunny Dey        S26CSEU2817
+Abhay Mondal     S26CSEU2768
+Manidhar Ketha   S26CSEU2917
+Sarthak          S26CSEU2771
+Ekansh	          S26CSEU2778
