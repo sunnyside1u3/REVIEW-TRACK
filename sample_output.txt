@@ -1,0 +1,86 @@
+==================================================
+REVIEWTRACK
+Customer Review Analysis System
+Team: Abhay | Sunny | Manidhar | Sarthak | Ekansh
+==================================================
+
+1. View all reviews
+2. Add a review
+3. Search reviews
+4. Analysis
+5. Generate report
+6. Exit
+Enter your choice: 
+ID | Product | Category | Rating | Customer | Review
+--------------------------------------------------------------------------------
+1 | Noise Buds Pro | electronics | 5/5 | Aarav | Great sound and long battery life
+2 | Noise Buds Pro | electronics | 4/5 | Diya | Good bass but case feels cheap
+3 | Speed Mixer | appliances | 3/5 | Kabir | Works fine but very loud
+4 | Spice Box Combo | food | 5/5 | Meera | Fresh and flavourful spices
+5 | Spice Box Combo | food | 4/5 | Rohan | Good value for money
+6 | Speed Mixer | appliances | 2/5 | Isha | Jar cracked after two weeks
+7 | Trail Backpack | fashion | 4/5 | Neel | Comfortable and spacious
+8 | Trail Backpack | fashion | 5/5 | Tara | Sturdy zips and good padding
+9 | Smart Lamp | electronics | 4/5 | Veer | Bright and easy to set up
+10 | Smart Lamp | electronics | 3/5 | Anika | App disconnects sometimes
+
+1. View all reviews
+2. Add a review
+3. Search reviews
+4. Analysis
+5. Generate report
+6. Exit
+Enter your choice: Enter keyword: 
+Matching reviews:
+
+ID | Product | Category | Rating | Customer | Review
+--------------------------------------------------------------------------------
+1 | Noise Buds Pro | electronics | 5/5 | Aarav | Great sound and long battery life
+2 | Noise Buds Pro | electronics | 4/5 | Diya | Good bass but case feels cheap
+
+1. View all reviews
+2. Add a review
+3. Search reviews
+4. Analysis
+5. Generate report
+6. Exit
+Enter your choice: 
+========== REVIEW ANALYSIS ==========
+Total reviews: 10
+Average rating: 3.9 /5
+Highest rating: 5 /5
+Lowest rating: 2 /5
+
+Rating Classification
+Positive: 7
+Neutral: 2
+Critical: 1
+
+Category Performance
+electronics : 4.0 /5
+appliances : 2.5 /5
+food : 4.5 /5
+fashion : 4.5 /5
+
+Product Ranking
+1 . Noise Buds Pro : 4.5 /5 (2 reviews)
+2 . Spice Box Combo : 4.5 /5 (2 reviews)
+3 . Trail Backpack : 4.5 /5 (2 reviews)
+4 . Smart Lamp : 3.5 /5 (2 reviews)
+5 . Speed Mixer : 2.5 /5 (2 reviews)
+
+1. View all reviews
+2. Add a review
+3. Search reviews
+4. Analysis
+5. Generate report
+6. Exit
+Enter your choice: Report generated: review_summary.txt
+
+1. View all reviews
+2. Add a review
+3. Search reviews
+4. Analysis
+5. Generate report
+6. Exit
+Enter your choice: Thank you for using ReviewTrack.
